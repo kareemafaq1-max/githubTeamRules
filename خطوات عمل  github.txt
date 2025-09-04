@@ -1,0 +1,39 @@
+اول مره 
+
+1- git init
+2- git add .
+2- git remote add origin https://github.com/KareemTolan/Misr-for-import-system.git  **var link 
+4- git commit -m "intial commit"
+5- git push
+
+مع الشغل 
+
+1- checkout master 
+2- update master
+3- create branch
+4- code ....> 
+5- commit / and commit anyway
+6- checkout master 
+7- update master remote 
+8- checkout your local branch
+9- merge master with my current local 
+10- push
+11- create pull request 
+
+
+
+
+
+misr for import *** 
+
+echo "# Misr-for-import-system" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/KareemTolan/Misr-for-import-system.git
+git push -u origin main
+
+git remote add origin https://github.com/KareemTolan/Misr-for-import-system.git
+git branch -M main
+git push -u origin main
